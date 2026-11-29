@@ -1,7 +1,9 @@
 package tareaestructurascontrol;
 
 import java.util.Scanner;
-
+/**
+ * @author Airton Jimmy rodriguez bravo
+ */
 public class Ejercicio4 {
 
     public static void main(String[] args) {
